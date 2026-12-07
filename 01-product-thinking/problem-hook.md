@@ -1,21 +1,15 @@
 # Problem Hook & Value Proposition (Module 1)
 
-> **Module 1 · ★ Deliverable 1.** Repo file `01-product-thinking/problem-hook.md`, part of your submission.
-> Do the lab in the **Module 1 · Lab 2 Guide** (linked from the Module 1 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It becomes the **Problem, Value & Hypothesis** slide of your Module 6 final deck. (Your Module 1 · Lab 1 discovery map lands in `strategic-map.md`.)
-> If we do nothing for 12 months, the company will…
-> The user is currently forced to…
-> We must solve [business risk] by addressing [user pain]…
-> For **[who]**, we will **[value]** because **[urgent why]**.
-
 ## Responses
-- **Chosen path (StreamLine, RouteLogic or your own):** _(not filled in)_
-- **Strategic crisis: if the company does nothing for 12 months, what happens to its market position?:** _(not filled in)_
-- **Moment of misery: what is the user doing outside the product because it is not serving them?:** _(not filled in)_
-- **Problem hook: the business risk and user pain in one urgent sentence:** _(not filled in)_
-- **Value proposition: the new value of your initiative, and why it is urgent to launch now:** _(not filled in)_
+- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** My own scenario, supporting our data-based product enhancements on other platforms: a Data-Product Impact Measurement Engine. It's an internal workflow product that takes each partner data-product intervention from metric scoping through to a normalized, cross-partner impact view.
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** If we do nothing for 12 months, we will keep launching partner interventions without established baselines or comparable metrics to demonstrate how and if our interventions are creating impact. As go-to-market activity grows, the manual process will not scale, and each new intervention will repeat the same scoping effort and use up partner goodwill on repeated asks. We will not be able to show consistent proof of what its data products change for partners and STARs for our funding partners. That weakens the evidence behind grants, partnerships and internal decisions, and it weakens our credibility as the source of evidence on skills-based hiring.
+- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** The first user (product and plaform lead) is currently forced to rebuild the measurement process by hand for every partner. They study the partner's product, draft metrics in a spreadsheet, and hold meetings to agree what to ask for. They then chase partners for updates one by one and translate each partner's differently formatted data so it can be tracked and compared. Because contracts are often signed before metrics are agreed, they also negotiate late amendments and interpret data that doesn't match what was requested. Additionally, metrics still need to be normalized against our org objectives and this is manual work to define how it is done and effort is also needed to synthesize for our larger org impact dashboard. 
+
+The additional user (a strategic stakeholder in our org) cannot represent intervention impact today in grant development or funding reporting. They require the product and platforms lead to source and translate metrics we might have into context for the reporting tactic.
+- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** To scale with our growing platform interventions, we must solve for our limited capacity to prove, consistently and credibly, what we change and are learning by addressing the manual, one-off process that partnership and product staff use to define, collect, and assess impact metrics for every partner.
+- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** For our partnership and product staff, we will provide a guided, AI-supported workflow that establishes standardized impact metrics at partner contract signing,  and rolls every partner's data into one comparable view. This can be leveraged for our org-wide strategy impact dashboard, more articulately representing the Platform Partnerships x Data Products work in our reporting.
 
 ## Cold-read your own hook
-- **Is the business risk high enough to justify a new initiative?:** _(not filled in)_
-- **Is the moment of misery a systemic problem or an edge case?:** _(not filled in)_
-- **Does the value proposition remove the obstacle you identified?:** _(not filled in)_
+- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** Yes, no doubts here - impact measurement/reporting is what proves our mission and strategy accomplishments and enables ongoing funding.
+- **Is the moment of misery a systemic problem or just an edge case?:** Genuinely a systemic issue. Limited resourcing and a growing partnership strategy means needing to find a solution to the busy work that enables us to report on our progress.
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** Very specific use cases, but broad, sustaining impact.
