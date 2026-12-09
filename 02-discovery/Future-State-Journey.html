@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Future State Journey: Partner Impact Engine</title>
+<meta name="claude:search" content="A one-page visual timeline of a four-stage future-state user journey for a data products product manager. Each stage lists user actions, internal state and the pain point addressed, followed by three competitive advantages over a manual workflow. Purple and orange cards under an arrow-style stage track. Also called a journey map or future state map.">
+
+<style>
+  @page { size: landscape; margin: 0.4in; }
+  * { box-sizing: border-box; }
+  body { font-family: "DM Sans", "Segoe UI", Arial, sans-serif; color: #1f1b2e; margin: 0; padding: 24px; background: #fff; font-size: 12px; line-height: 1.4; }
+  h1 { font-size: 22px; margin: 0 0 4px; color: #3b1f6e; }
+  .sub { color: #4a4560; margin: 0 0 14px; }
+  .sub b { color: #1f1b2e; }
+  .track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-bottom: 10px; }
+  .step { position: relative; background: #3b1f6e; color: #fff; padding: 8px 12px 8px 22px; font-weight: 700; font-size: 12px; clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%, 14px 50%); }
+  .step:first-child { clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%); padding-left: 12px; }
+  .step small { display: block; font-weight: 400; opacity: .85; font-size: 10px; }
+  .cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .card { border: 1px solid #d9d4e8; border-radius: 8px; padding: 10px; background: #faf9fd; }
+  .card h2 { font-size: 13px; margin: 0 0 6px; color: #3b1f6e; }
+  .lbl { font-size: 9.5px; letter-spacing: .06em; text-transform: uppercase; color: #c2570c; font-weight: 700; margin: 8px 0 2px; }
+  ul { margin: 0; padding-left: 14px; }
+  li { margin-bottom: 3px; }
+  p { margin: 0; }
+  .refs { color: #6a6580; font-size: 10px; }
+  .adv { margin-top: 12px; border-top: 3px solid #e8731a; padding-top: 8px; }
+  .adv h3 { margin: 0 0 4px; font-size: 13px; color: #3b1f6e; }
+  .advgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .advgrid div { background: #fff4ea; border-radius: 8px; padding: 8px 10px; }
+  .note { margin-top: 8px; color: #6a6580; font-size: 10px; }
+</style>
+</head>
+<body>
+  <h1>Future State Journey: Partner Impact Engine</h1>
+  <p class="sub"><b>Persona:</b> Data products PM who scopes each new partner's metrics. <b>Goal:</b> Launch each partner intervention with agreed, comparable metrics so the team can credibly say which interventions are working.</p>
+
+  <div class="track">
+    <div class="step">1 Scope at Signing<small>before contract</small></div>
+    <div class="step">2 Lock the Baseline<small>before launch</small></div>
+    <div class="step">3 Collect Consistently<small>after launch</small></div>
+    <div class="step">4 Compare &amp; Report<small>leadership / funders</small></div>
+  </div>
+
+  <div class="cols">
+    <div class="card">
+      <h2>1. Scope at Signing</h2>
+      <div class="lbl">User Action</div>
+      <ul>
+        <li>Answer guided prompts on the intervention -&gt; AI drafts a standard metric set in minutes.</li>
+        <li>Review and approve metrics before contract signature -&gt; metrics agreed, no late amendments.</li>
+      </ul>
+      <div class="lbl">Internal State</div>
+      <p>In control. Judgment goes into reviewing a draft, not starting from a blank page.</p>
+      <div class="lbl">Pain Point Addressed</div>
+      <p>Week-long, by-hand scoping that varies by person. Metrics agreed after signing.</p>
+      <p class="refs">UXR-01, UXR-02 · ISSUE-2041, ISSUE-2068</p>
+    </div>
+    <div class="card">
+      <h2>2. Lock the Baseline</h2>
+      <div class="lbl">User Action</div>
+      <ul>
+        <li>Capture the pre-launch baseline inside the workflow -&gt; before/after change becomes measurable.</li>
+        <li>Send the partner one request: metrics, definitions, format, cadence -&gt; partner answers once.</li>
+      </ul>
+      <div class="lbl">Internal State</div>
+      <p>Assured. The partner relationship feels organized, not like repeated chasing.</p>
+      <div class="lbl">Pain Point Addressed</div>
+      <p>No before number. Repeated, uncoordinated partner requests.</p>
+      <p class="refs">UXR-01, UXR-04 · ISSUE-2041</p>
+    </div>
+    <div class="card">
+      <h2>3. Collect Consistently</h2>
+      <div class="lbl">User Action</div>
+      <ul>
+        <li>Partner submits via standard template with n, numerator, denominator, window -&gt; no guesswork.</li>
+        <li>Workflow flags late updates automatically -&gt; no reliance on whoever remembers.</li>
+      </ul>
+      <div class="lbl">Internal State</div>
+      <p>Relieved. No copying updates from email, slides and Slack into a sheet.</p>
+      <div class="lbl">Pain Point Addressed</div>
+      <p>Scattered, ambiguous updates. No reminders or late flags.</p>
+      <p class="refs">UXR-03, 05, 06 · ISSUE-2047, 2052, 2063</p>
+    </div>
+    <div class="card">
+      <h2>4. Compare &amp; Report</h2>
+      <div class="lbl">User Action</div>
+      <ul>
+        <li>Open one view mapping every partner to shared indicators -&gt; interventions become comparable.</li>
+        <li>Export evidence labeled "associated" or "causal" -&gt; funder claims stay defensible.</li>
+      </ul>
+      <div class="lbl">Internal State</div>
+      <p>Credible. Can answer "which is working better" honestly, with caveats visible.</p>
+      <div class="lbl">Pain Point Addressed</div>
+      <p>No cross-partner roll-up. Association presented as causation.</p>
+      <p class="refs">UXR-07, 09, 10 · ISSUE-2056, 2074</p>
+    </div>
+  </div>
+
+  <div class="adv">
+    <h3>3 Competitive Advantages Over the Manual Workaround</h3>
+    <div class="advgrid">
+      <div><b>1. Consistent by design.</b> Same standard metrics no matter who scopes, so results compare across partners.</div>
+      <div><b>2. Baseline-first.</b> Metrics and baselines are locked at signing, so impact can be shown from day one.</div>
+      <div><b>3. Scales without more effort.</b> Guided review replaces a week of blank-page work; reporting rolls up automatically.</div>
+    </div>
+  </div>
+  <p class="note">Dependencies: shared indicators rely on MLE and Topology outputs (ISSUE-2056). Requests should cover only what partners can share (UXR-11). Feeds the org-wide impact dashboard.</p>
+</body>
+</html>
